@@ -197,6 +197,35 @@ The relevant copyright holder may reinstate these permissions.
 
 Termination does not affect the rights of other recipients who continue to comply with the license.
 
+## 16.1 Individual Revocation of Permissions
+
+The Original Author, Yenoyosh, reserves the right,
+to the extent permitted by applicable law, to revoke
+the permissions granted under this license for any
+specific individual, organization or legal entity.
+
+This right may be exercised even if the recipient
+has not previously violated this license.
+
+Revocation must be communicated to the affected
+recipient in written or electronic form.
+
+Following an effective revocation, the affected
+recipient must cease all further use, modification
+and distribution of the affected licensed material
+within the applicable notice period.
+
+Revocation does not affect:
+
+- Independently developed contributions.
+- Rights granted under third-party licenses.
+- Rights of other compliant recipients.
+- Mandatory statutory rights.
+- Activities lawfully completed before revocation.
+
+The Original Author may reinstate revoked
+permissions at their discretion.
+
 ## 17. License Version
 
 Software explicitly released under Yeno Software License Version 1.0 remains subject to that version.
