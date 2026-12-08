@@ -1586,7 +1586,7 @@ Share knowledge with other developers.
 **KosmOS — Small hardware. Big ambitions.**
 
 
-***Have fun testing, exploring, modifying and building upon KosmOS (: ***
+##Have fun testing, exploring, modifying and building upon KosmOS (:
 
 Developed by **Yenoyosh**.
 
