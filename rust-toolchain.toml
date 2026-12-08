@@ -1,0 +1,5 @@
+[toolchain]
+channel = "nightly-2026-02-01"
+profile = "minimal"
+components = ["llvm-tools-preview"]
+targets = ["x86_64-unknown-none", "x86_64-unknown-uefi"]

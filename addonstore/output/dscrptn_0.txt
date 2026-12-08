@@ -1,0 +1,14 @@
+id=0
+name=KosmOS Universe - Horsehead Nebula
+author=ESA/Euclid/Euclid Consortium/NASA, J.-C. Cuillandre (CEA Paris-Saclay), G. Anselmi
+license=CC BY-SA 3.0 IGO
+source=https://www.esa.int/ESA_Multimedia/Images/2023/11/Euclid_s_view_of_the_Horsehead_Nebula
+description=Pferdekopfnebel
+width=1248
+height=665
+format=KWP1
+size=377672
+sha256=e1e2d766a603d06cd68e74f664f935a6731721547d33aba2416f3b869dc1a330
+file=pctr_0.kwp
+preview=thumb_0.jpg
+changes=Cropped, converted to RGB565, losslessly compressed after conversion

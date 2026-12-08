@@ -1,0 +1,9 @@
+[package]
+name = "xtask"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+bootloader = "0.11.15"
+fatfs = { version = "0.3.6", default-features = false, features = ["std"] }

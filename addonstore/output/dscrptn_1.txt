@@ -1,0 +1,14 @@
+id=1
+name=KosmOS Universe - Rho Ophiuchi
+author=NASA, ESA, CSA, STScI, K. Pontoppidan (STScI), A. Pagan (STScI)
+license=CC BY 4.0
+source=https://esawebb.org/images/weic2316a/
+description=Sternentstehungsgebiet
+width=974
+height=721
+format=KWP1
+size=342939
+sha256=d68717daf2d21ba6c8e17727627a6b803fd259f64f8437156f04105cbe610440
+file=pctr_1.kwp
+preview=thumb_1.jpg
+changes=Cropped, converted to RGB565, losslessly compressed after conversion

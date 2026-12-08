@@ -1,0 +1,484 @@
+# Hand-written German training examples. FORMAT: LABEL<TAB>SENTENCE
+# No programmatic paraphrase synthesis. Keep genuinely different sentences and situations.
+OPEN_APP	Öffne bitte den Explorer.
+OPEN_APP	Kannst du den Dateimanager starten?
+OPEN_APP	Ich möchte in den Einstellungen etwas nachsehen.
+OPEN_APP	Hol mir das Terminal auf den Bildschirm.
+OPEN_APP	Mach mal EDT auf.
+OPEN_APP	Starte den Browser, falls er verfügbar ist.
+OPEN_APP	Ich muss an meine Dateien, öffne den Explorer.
+OPEN_APP	Könntest du die Shell als Fenster anzeigen?
+OPEN_APP	Bring die Einstellungen nach vorne.
+OPEN_APP	Zeig mir den Texteditor.
+OPEN_APP	Lass den Explorer laufen.
+OPEN_APP	Einmal die Systeminfo-App aufmachen, bitte.
+OPEN_APP	Wo ist der Browser? Starte den mal.
+OPEN_APP	Ich will die Konsole benutzen.
+OPEN_APP	Oeffne das Einstellungsfenster.
+OPEN_APP	Start ma den Datei-Explorer.
+OPEN_APP	Yoshu, ich brauch den Editor jetzt.
+OPEN_APP	Ruf die Anwendung Einstellungen auf.
+OPEN_APP	Bring mir das Browserfenster hoch.
+OPEN_APP	Kannst du das Programm EDT ausführen?
+OPEN_APP	Klick für mich das Ordnersymbol an.
+OPEN_APP	Lad die Dateiverwaltung.
+OPEN_APP	Es wäre gut, die Systemeinstellungen offen zu haben.
+OPEN_APP	Bitte in den Explorer wechseln.
+OPEN_APP	Den Terminal hätte ich gern als Fenster.
+CLOSE_APP	Schließ den Explorer wieder.
+CLOSE_APP	Mach das Editorfenster zu.
+CLOSE_APP	Beende die Einstellungen, ich bin fertig.
+CLOSE_APP	Kannst du das aktuelle Fenster schließen?
+CLOSE_APP	Der Browser kann jetzt weg.
+CLOSE_APP	Räum das Terminalfenster vom Desktop.
+CLOSE_APP	Bitte das geöffnete EDT-Fenster beenden.
+CLOSE_APP	Schließe nur den Dateimanager.
+CLOSE_APP	Das Fenster vor mir brauche ich nicht mehr.
+CLOSE_APP	Mach die Konsole zu, nicht den Computer.
+CLOSE_APP	Den Dialog kannst du schließen.
+CLOSE_APP	Ich bin mit dem Texteditor durch, bitte beenden.
+CLOSE_APP	Fenster weg, danke.
+CLOSE_APP	Schliess ma die Settings.
+CLOSE_APP	Kannst du das Pop-up zumachen?
+CLOSE_APP	Beende dieses Programmfenster.
+CLOSE_APP	Das offene Explorer-Fenster soll verschwinden.
+CLOSE_APP	Fenster bitte dichtmachen.
+CLOSE_APP	Nur die App schließen, sonst nichts.
+CLOSE_APP	Diesen Tab beziehungsweise das Fenster bitte zu.
+CREATE_FILE	Erstelle eine leere Datei auf dem Desktop.
+CREATE_FILE	Lege in /USER/DOCUMENTS eine Notiz namens idee.txt an.
+CREATE_FILE	Kannst du eine neue Textdatei erzeugen?
+CREATE_FILE	Ich brauche ein Dokument mit dem Inhalt Hallo Welt.
+CREATE_FILE	Mach mir eine Datei in /USER mit dem Text Testlauf.
+CREATE_FILE	Schreib meinen Einkaufszettel in eine neue Datei.
+CREATE_FILE	Yoshu, erselle bitte ne datei aufm desktiop.
+CREATE_FILE	Bitte lege status.log im Ordner /SYSTEM/LOGS an.
+CREATE_FILE	Generiere eine neue Datei, ohne eine bestehende zu überschreiben.
+CREATE_FILE	Ich will ein neues Dokument speichern.
+CREATE_FILE	Bau mir auf dem Schreibtisch eine Datei mit einer Begrüßung.
+CREATE_FILE	Wie heißt du? Erstelle eine Datei mit deinem Namen auf dem Desktop.
+CREATE_FILE	Kannst du eine TXT namens test.txt erstellen?
+CREATE_FILE	Anlegen: /USER/DESKTOP/brief.txt mit Inhalt Guten Morgen.
+CREATE_FILE	Ich hätte gern eine Datei, die nur dndd enthält.
+CREATE_FILE	Speicher das Wort Kartoffel in einer neuen Notiz.
+CREATE_FILE	Leg eine Datei an, Name noch egal.
+CREATE_FILE	Eine neue Datei aufm Desktop bitte, Text soll Yoshu sein.
+CREATE_FILE	Schreib mir etwas in ein frisch angelegtes Textdokument.
+CREATE_FILE	Mach ne txt draus, Inhalt ist Hallo.
+CREATE_FILE	Ich möchte die Datei /USER/test.dat neu anlegen.
+CREATE_FILE	Kannst du ein neues File erstellen, nicht öffnen?
+CREATE_FILE	Schreib in die neue Datei: Das ist ein Test.
+CREATE_FILE	Neues Dokument namens aufgabe.txt auf dem Desktop.
+CREATE_FILE	Wie wäre es mit einem frisch erstellten Logfile?
+MOVE_FILE	Verschiebe die Notizen vom Desktop nach /USER/DOCUMENTS.
+MOVE_FILE	Schieb diese Datei bitte in den anderen Ordner.
+MOVE_FILE	Pack den Bericht von /USER/DESKTOP nach /USER/ARCHIV.
+MOVE_FILE	Kannst du das Dokument woanders hinbewegen?
+MOVE_FILE	Die Datei mit dem komischen Namen aufm Desktop soll weg.
+MOVE_FILE	Ich möchte meine TXT nach /SYSTEM/TEST verschieben.
+MOVE_FILE	Zieh den ausgewählten Eintrag in den Dokumenteordner.
+MOVE_FILE	Bewege /USER/test.txt zu /USER/BACKUP/test.txt.
+MOVE_FILE	Kannst du das File in einen Unterordner verlagern?
+MOVE_FILE	Schieb mal das da drüben rüber.
+MOVE_FILE	Ordne die Datei in /USER/PROJEKTE ein.
+MOVE_FILE	Ich will, dass die Datei ihren Ordner wechselt.
+MOVE_FILE	Bring den Desktop-Bericht ins Archiv.
+MOVE_FILE	Die Datei gehört nicht hierher, verschieb sie.
+MOVE_FILE	Verschib das Dokument auf dem Desktiop in /USER.
+MOVE_FILE	Übertrage diese Datei innerhalb des Dateisystems in einen anderen Pfad.
+MOVE_FILE	Setz den gespeicherten Text nach /USER/DOCUMENTS um.
+MOVE_FILE	Es soll eine Verschiebung stattfinden, keine Kopie.
+MOVE_FILE	Kannst du den seltsamen Dateinamen aus dem Desktopordner entfernen und anderswo ablegen?
+MOVE_FILE	Die ausgewählte Datei bitte nach /USER/DOWNLOADS.
+MOVE_FILE	Bitte relocate die Notiz, nicht duplizieren.
+MOVE_FILE	Verschiebe sie aus /USER/DESKTOP heraus.
+MOVE_FILE	Pack die Datei in den Ordner, den ich gleich nenne.
+MOVE_FILE	Woanders ablegen, aber den Inhalt behalten.
+MOVE_FILE	Ich will die Datei an einen neuen Speicherort bringen.
+COPY_FILE	Kopier die Datei bitte in mein Backup-Verzeichnis.
+COPY_FILE	Erstelle eine zweite Kopie von notizen.txt.
+COPY_FILE	Dupliziere den ausgewählten Eintrag.
+COPY_FILE	Ich brauche denselben Text auch in /USER/ARCHIV.
+COPY_FILE	Kannst du /USER/a.txt nach /USER/b.txt kopieren?
+COPY_FILE	Lass das Original hier und lege eine Kopie drüben ab.
+COPY_FILE	Verdopple diese Datei.
+COPY_FILE	Kopiere alle ausgewählten Dateien auf den Desktop.
+COPY_FILE	Mach ein Backup von dieser Konfiguration.
+COPY_FILE	Ich will die Datei zweimal haben.
+COPY_FILE	Die Datei soll sowohl hier als auch in /USER/DOCUMENTS liegen.
+COPY_FILE	Bitte diese TXT duplizieren, nicht verschieben.
+COPY_FILE	Kopier mal das Dokument in den Projektordner.
+COPY_FILE	Lege eine Sicherungskopie von /USER/test.txt an.
+COPY_FILE	Schreib das gleiche File an einen zweiten Ort.
+COPY_FILE	Kannst du die Datei als Kopie speichern?
+COPY_FILE	Nur kopieren, das Original darf nicht verschwinden.
+COPY_FILE	Ich hätte gern ein Duplikat der Liste.
+COPY_FILE	Übertrage eine Kopie nach /USER/BACKUP.
+COPY_FILE	Kopier die komische Datei vom Desktop irgendwohin, frag mich wohin.
+DELETE_FILE	Lösch bitte die Datei test.tmp.
+DELETE_FILE	Entferne die ausgewählte Textdatei.
+DELETE_FILE	Ich will das Dokument endgültig loswerden.
+DELETE_FILE	Kannst du /USER/alte_notiz.txt löschen?
+DELETE_FILE	Schmeiß die Datei in den Papierkorb.
+DELETE_FILE	Die alte Sicherung brauche ich nicht mehr, lösche sie.
+DELETE_FILE	Räume diese Datei weg, ohne sie zu verschieben.
+DELETE_FILE	Delete das Logfile, bitte.
+DELETE_FILE	Das kann komplett weg, die Datei meine ich.
+DELETE_FILE	Bitte den Eintrag vom Datenträger entfernen.
+DELETE_FILE	Vergiss diese Datei, lösch sie.
+DELETE_FILE	Vernichte die Kopie namens temp.dat.
+DELETE_FILE	Datei löschen, aber vorher noch mal fragen.
+DELETE_FILE	Kannst du den Ordnerinhalt löschen?
+DELETE_FILE	Leere den Papierkorb.
+DELETE_FILE	Ich möchte die gespeicherte Datei entfernen.
+DELETE_FILE	Mach /USER/OLD/test.txt weg.
+DELETE_FILE	Die temporäre Datei ist Müll.
+DELETE_FILE	Weg mit diesem Dokument, endgültig.
+DELETE_FILE	Bitte nichts anderes löschen, nur die markierte Datei.
+LIST_FILES	Liste mir alle Dateien mit Pfad und Inhalt auf.
+LIST_FILES	Was liegt im Verzeichnis /USER/DESKTOP?
+LIST_FILES	Zeig alle gespeicherten Dateien.
+LIST_FILES	Welche Dateien sind in diesem Ordner?
+LIST_FILES	Gib mir eine Dateiliste.
+LIST_FILES	Kannst du alle Pfade im Dateisystem aufzählen?
+LIST_FILES	Ich brauche eine Übersicht über die vorhandenen Dateien.
+LIST_FILES	Was befindet sich unter /SYSTEM?
+LIST_FILES	Bitte rekursiv alles auflisten.
+LIST_FILES	Zeige die Ordner und Dateien als Baum.
+LIST_FILES	Welche Dokumente habe ich auf dem Desktop?
+LIST_FILES	Lies das Verzeichnis aus, aber keine Dateien verändern.
+LIST_FILES	Mir fehlt eine Übersicht über meine Dateien.
+LIST_FILES	Mach eine Aufstellung der Pfade.
+LIST_FILES	List ma sämtliche Files.
+LIST_FILES	Gib alle Dateinamen aus und zusätzlich ihren Inhalt.
+LIST_FILES	Zeig mir, was alles in KosmFS liegt.
+LIST_FILES	Kannst du die Verzeichnisstruktur anzeigen?
+LIST_FILES	Ich will jede Datei sehen, nicht nur die erste Seite.
+LIST_FILES	Zeig die Dateien im Ordner mitsamt ihren vollständigen Pfaden.
+READ_FILE	Was steht in /USER/DESKTOP/idee.txt?
+READ_FILE	Lies mir den Inhalt der markierten Datei vor.
+READ_FILE	Öffne den Text von notizen.txt zum Lesen.
+READ_FILE	Gib den Inhalt von /USER/test.txt aus.
+READ_FILE	Kannst du dieses Dokument anzeigen?
+READ_FILE	Ich möchte sehen, was in der Datei gespeichert ist.
+READ_FILE	Zeig nur den Inhalt der einen Datei, keine Liste.
+READ_FILE	Was enthält das Logfile?
+READ_FILE	Lies bitte die Konfiguration.
+READ_FILE	Ich will den Text aus dem Dokument sehen.
+READ_FILE	Kannst du die Datei auslesen, ohne sie zu ändern?
+READ_FILE	Wie lautet der gespeicherte Inhalt von test.dat?
+READ_FILE	Zeig mir den Inhalt der aktuell ausgewählten Datei.
+READ_FILE	Ich möchte einen Blick in die Datei werfen.
+READ_FILE	Bitte öffne die Notiz im Lesemodus.
+READ_FILE	Inhalt von /SYSTEM/CONFIG anzeigen.
+READ_FILE	Lese mal die Datei dort.
+READ_FILE	Was ist in diesem File drin?
+READ_FILE	Lass den Text der Datei erscheinen.
+READ_FILE	Gib den gespeicherten Text wieder.
+WRITE_FILE	Schreib Hallo in die bestehende Datei test.txt.
+WRITE_FILE	Ändere den Inhalt von /USER/notiz.txt auf Fertig.
+WRITE_FILE	Überschreibe das Dokument mit neuem Text.
+WRITE_FILE	Kannst du die geöffnete Datei speichern?
+WRITE_FILE	Füge den Satz Heute ist Montag zur Notiz hinzu.
+WRITE_FILE	Aktualisiere den Text in meinem Dokument.
+WRITE_FILE	Ersetze den bisherigen Dateiinhalt durch dndd.
+WRITE_FILE	Schreibe noch eine Zeile ans Ende der Datei.
+WRITE_FILE	Bitte meine Änderungen abspeichern.
+WRITE_FILE	Bearbeite diese Datei, nicht neu anlegen.
+WRITE_FILE	Speicher das, was ich eben getippt habe.
+WRITE_FILE	Kannst du den Text in dem bestehenden File verändern?
+WRITE_FILE	Hänge einen weiteren Absatz an.
+WRITE_FILE	In /USER/test.txt soll jetzt nur noch Yoshu stehen.
+WRITE_FILE	Schreib in die ausgewählte Datei Guten Tag.
+WRITE_FILE	Ersetze den Inhalt, behalte aber den Namen.
+WRITE_FILE	Änder bitte den gespeicherten Text.
+WRITE_FILE	Mach einen neuen Inhalt für diese alte Datei.
+WRITE_FILE	Append die Zeile Status OK an die Logdatei.
+WRITE_FILE	Dokument aktualisieren und speichern.
+RENAME_FILE	Benenne die Datei test.txt in test2.txt um.
+RENAME_FILE	Kannst du dieses Dokument umbenennen?
+RENAME_FILE	Die Notiz soll künftig ideen.txt heißen.
+RENAME_FILE	Ändere nur den Dateinamen, nicht den Speicherort.
+RENAME_FILE	Mach aus alt.log bitte neu.log.
+RENAME_FILE	Gib dem markierten Eintrag einen anderen Namen.
+RENAME_FILE	Wie wäre es, die Datei als bericht.txt zu benennen?
+RENAME_FILE	Bitte rename die Desktopdatei.
+RENAME_FILE	Ich will einen besseren Namen für diese Datei vergeben.
+RENAME_FILE	Der Dateiname hat einen Tippfehler, korrigiere ihn.
+RENAME_FILE	Kannst du den Namen dieser TXT anpassen?
+RENAME_FILE	Verpasse dem File einen neuen Namen.
+RENAME_FILE	Ändere nur die Bezeichnung der Datei.
+RENAME_FILE	Aus notiz1 soll notiz_final werden.
+RENAME_FILE	Das Dokument umtaufen, nicht verschieben.
+RENAME_FILE	Bennene die Datei um.
+RENAME_FILE	Ich will die Datei unter einem anderen Namen sehen.
+RENAME_FILE	Neue Bezeichnung: aufgabe.txt.
+RENAME_FILE	Mach bitte den Dateinamen lesbarer.
+RENAME_FILE	Der Name der Datei soll geändert werden.
+CREATE_DIR	Erstelle einen neuen Ordner auf dem Desktop.
+CREATE_DIR	Leg ein Verzeichnis namens Projekte unter /USER an.
+CREATE_DIR	Ich brauche einen Ordner für meine Texte.
+CREATE_DIR	Kannst du /USER/ARCHIV als Verzeichnis anlegen?
+CREATE_DIR	Bitte einen neuen Unterordner erzeugen.
+CREATE_DIR	Mach einen Folder für Backups.
+CREATE_DIR	Richte einen Ordner namens Spiele ein.
+CREATE_DIR	Eine neue Mappe im Dateisystem, bitte.
+CREATE_DIR	Erzeuge das Verzeichnis /USER/DOKUMENTE.
+CREATE_DIR	Ich hätte gern einen leeren Ordner.
+CREATE_DIR	Leg eine Directory für Tests an.
+CREATE_DIR	Auf dem Schreibtisch soll ein neuer Ordner sein.
+CREATE_DIR	Ordner erstellen, keine Datei.
+CREATE_DIR	Bitte einen Unterordner namens Fotos einrichten.
+CREATE_DIR	Mach mir eine Verzeichnisstruktur für das Projekt.
+CREATE_DIR	Neuen Ordner anlegen in /USER/DESKTOP.
+CREATE_DIR	Erstell einen Ordner namens Yoshu.
+CREATE_DIR	Kannst du eine neue Ablage für Dateien schaffen?
+CREATE_DIR	Ich benötige einen Speicherordner.
+CREATE_DIR	Bitte /USER/TESTS als Ordner hinzufügen.
+RESTART_SYSTEM	Reboot den PC.
+RESTART_SYSTEM	Starte KosmOS neu.
+RESTART_SYSTEM	Kannst du einen Neustart durchführen?
+RESTART_SYSTEM	Ich möchte den Rechner rebooten.
+RESTART_SYSTEM	Fahr herunter und starte danach wieder.
+RESTART_SYSTEM	Neu starten bitte, nicht ausschalten.
+RESTART_SYSTEM	Mach einen Warmstart.
+RESTART_SYSTEM	Einmal rebooten, danke.
+RESTART_SYSTEM	Kannst du die Kiste neu hochfahren?
+RESTART_SYSTEM	Restart das System.
+RESTART_SYSTEM	Bitte einen Systemneustart auslösen.
+RESTART_SYSTEM	KosmOS soll erneut booten.
+RESTART_SYSTEM	Ich will den Computer neu starten, sobald ich bestätige.
+RESTART_SYSTEM	Ein Neustart wäre jetzt hilfreich.
+RESTART_SYSTEM	Starte den Kernel noch einmal neu.
+RESTART_SYSTEM	Neustarten, nicht nur das Fenster schließen.
+RESTART_SYSTEM	Bitte reboote den ganzen PC.
+RESTART_SYSTEM	Einmal neu booten.
+RESTART_SYSTEM	Kannst du den Rechner zurücksetzen und wieder starten?
+RESTART_SYSTEM	Mach einen Reboot, wenn ich Ja sage.
+SHUTDOWN_SYSTEM	Fahr den Computer herunter.
+SHUTDOWN_SYSTEM	Schalte KosmOS aus.
+SHUTDOWN_SYSTEM	Kannst du den PC ausschalten?
+SHUTDOWN_SYSTEM	Bitte das System herunterfahren.
+SHUTDOWN_SYSTEM	Ich bin fertig, der Rechner darf ausgehen.
+SHUTDOWN_SYSTEM	Mach die Kiste ganz aus.
+SHUTDOWN_SYSTEM	Power off, bitte.
+SHUTDOWN_SYSTEM	Beende den Betrieb des Computers.
+SHUTDOWN_SYSTEM	Shutdown the system.
+SHUTDOWN_SYSTEM	Ausschalten, kein Neustart.
+SHUTDOWN_SYSTEM	Fahr den PC runter.
+SHUTDOWN_SYSTEM	Den Computer bitte richtig abschalten.
+SHUTDOWN_SYSTEM	Ich möchte das Gerät stromlos machen.
+SHUTDOWN_SYSTEM	Herunterfahren, nachdem ich bestätigt habe.
+SHUTDOWN_SYSTEM	System off, bitte.
+SHUTDOWN_SYSTEM	Mach KosmOS aus und lass es aus.
+SHUTDOWN_SYSTEM	Nicht rebooten, einfach ausschalten.
+SHUTDOWN_SYSTEM	Kannst du den Rechner ausschalten, wenn alles gespeichert ist?
+SHUTDOWN_SYSTEM	Jetzt herunterfahren, aber frag vorher.
+SHUTDOWN_SYSTEM	Lass den PC ausgehen.
+SYS_INFO	Zeig mir Informationen über diesen Computer.
+SYS_INFO	Wie viel RAM verwendet KosmOS gerade?
+SYS_INFO	Wie heiß wird die CPU?
+SYS_INFO	Kannst du die Systemversion anzeigen?
+SYS_INFO	Was für eine CPU steckt im FUTRO?
+SYS_INFO	Zeig mir den Systemstatus.
+SYS_INFO	Wie viel Speicher ist noch frei?
+SYS_INFO	Ich brauche Hardwareinformationen.
+SYS_INFO	Sag mir die aktuelle Kernelversion.
+SYS_INFO	Was sagt der Temperaturfühler?
+SYS_INFO	Wie hoch ist der RAM-Verbrauch?
+SYS_INFO	Zeig mal die Uptime.
+SYS_INFO	Welche Hardware hat der Rechner erkannt?
+SYS_INFO	Was weißt du über das System?
+SYS_INFO	Öffne die Systeminformationen nicht, sag mir die Daten.
+SYS_INFO	Kannst du die Auslastung anzeigen?
+SYS_INFO	Infos zu CPU und Speicher, bitte.
+SYS_INFO	Wie viel Arbeitsspeicher belegt der Desktop?
+SYS_INFO	Statusbericht über KosmOS anzeigen.
+SYS_INFO	Läuft der Kernel stabil?
+HELP	Was kannst du alles?
+HELP	Zeig mir die möglichen Befehle.
+HELP	Ich brauche Hilfe bei Yoshu.
+HELP	Wie funktioniert der Assistent?
+HELP	Was soll ich hier eintippen?
+HELP	Welche Aktionen verstehst du?
+HELP	Erklär mir deine Funktionen.
+HELP	Gib eine kleine Anleitung.
+HELP	Wie benutze ich dich?
+HELP	Hilfe, ich kenne die Syntax nicht.
+HELP	Kannst du mir Beispiele geben?
+HELP	Welche Kommandos unterstützt KosmOS?
+HELP	Ich weiß nicht, was ich sagen soll.
+HELP	Sag mir, wie deine Dateiaufgaben funktionieren.
+HELP	Zeig deine Fähigkeiten.
+HELP	Wie fange ich an?
+HELP	Ich möchte die Anleitung lesen.
+HELP	Kannst du mir deine Möglichkeiten erklären?
+HELP	Yoshu, hilf mir beim Einstieg.
+HELP	Sag mal, wie du arbeitest.
+CANCEL	Abbrechen, bitte.
+CANCEL	Vergiss den letzten Auftrag.
+CANCEL	Stopp, mach nichts.
+CANCEL	Ich möchte die Aktion doch nicht.
+CANCEL	Hör auf, Yoshu.
+CANCEL	Zurück, keine Änderung durchführen.
+CANCEL	Ich habe es mir anders überlegt.
+CANCEL	Bitte den Vorgang verwerfen.
+CANCEL	Nicht ausführen!
+CANCEL	Abbruch.
+CANCEL	Lass das lieber bleiben.
+CANCEL	Okay, Plan wieder löschen.
+CANCEL	Cancel die ausstehende Aufgabe.
+CANCEL	Ich nehme den Befehl zurück.
+CANCEL	Denk nicht mehr an die letzte Dateiaktion.
+CANCEL	Ich will das doch nicht mehr machen.
+CANCEL	Beende den Vorgang ohne Veränderungen.
+CANCEL	Verwirf meinen letzten Wunsch.
+CANCEL	Nichts davon ausführen.
+CANCEL	Bitte doch nicht.
+UNKNOWN	Wie heißt du eigentlich?
+UNKNOWN	Erzähl mir einen Witz über Dinosaurier.
+UNKNOWN	Heute ist schönes Wetter.
+UNKNOWN	Ich esse gleich zu Mittag.
+UNKNOWN	Wann ist morgen Sonnenaufgang?
+UNKNOWN	Magst du Pixelart?
+UNKNOWN	Warum ist die Erde rund?
+UNKNOWN	Was hältst du von meinem Wallpaper?
+UNKNOWN	Ich schreibe gerade eine Projektbeschreibung.
+UNKNOWN	Hallo Yoshu, bist du da?
+UNKNOWN	Du bist wirklich niedlich.
+UNKNOWN	Was ist die Hauptstadt von Portugal?
+UNKNOWN	Hier ist nur ein Test ohne Auftrag.
+UNKNOWN	Ein Apfel liegt auf dem Tisch.
+UNKNOWN	Was bedeutet das Wort Kernel?
+UNKNOWN	Ich weiß nicht, was ich tun soll heute Abend.
+UNKNOWN	Ich überlege, ob ich eine Datei erstelle.
+UNKNOWN	Ein Neustart könnte vielleicht irgendwann nötig werden.
+UNKNOWN	Ich will nur über Dateien reden.
+UNKNOWN	Du sollst keinesfalls etwas löschen.
+UNKNOWN	Wie funktioniert ein Dateisystem theoretisch?
+UNKNOWN	Ich frage mich, wie man den Computer ausschaltet.
+UNKNOWN	Schön, dass du da bist.
+UNKNOWN	Was ist eine Programmiersprache?
+UNKNOWN	Ich möchte keinen Befehl ausführen.
+CHANGE_SETTINGS	Stell das Design bitte auf dunkel.
+CHANGE_SETTINGS	Ich möchte die Sprache auf Englisch umstellen.
+CHANGE_SETTINGS	Schalte Animationen in den Einstellungen aus.
+CHANGE_SETTINGS	Kannst du die Taskleiste kompakter machen?
+CHANGE_SETTINGS	Mach die Systemklänge an.
+CHANGE_SETTINGS	Ändere das Wallpaper auf Berglandschaft.
+CHANGE_SETTINGS	Aktiviere die Fenster-Einrastfunktion.
+CHANGE_SETTINGS	Zeig Dateien auf dem Desktop an.
+CHANGE_SETTINGS	Ich möchte die primäre Maustaste auf rechts legen.
+CHANGE_SETTINGS	Schalte den CPU- und RAM-Schutz ein.
+CHANGE_SETTINGS	Deaktiviere den Start im Shell-Modus.
+CHANGE_SETTINGS	Nimm das automatische Herunterfahren bei kritischem Akku raus.
+CHANGE_SETTINGS	Stell die Login-Animation auf drei Sekunden.
+CHANGE_SETTINGS	Bitte Hintergrundbild FluentWave benutzen.
+CHANGE_SETTINGS	Schalt den Akzent vom Wallpaper ab.
+CHANGE_SETTINGS	Aktivier Stromsparen bei 25 Prozent Akku.
+CHANGE_SETTINGS	Lass das Datum in der Taskleiste anzeigen.
+CHANGE_SETTINGS	Kann man diese flüssigen Fenster-Animationen deaktivieren?
+CHANGE_SETTINGS	Könntest du von hell auf dark mode wechseln?
+CHANGE_SETTINGS	Die Desktopdateien bitte ausblenden.
+CHANGE_SETTINGS	Der Mauszeiger soll mit rechter Haupttaste arbeiten.
+CHANGE_SETTINGS	Bitte die erweiterten Berechtigungen einschalten.
+CHANGE_SETTINGS	Nimm für KosmOS statt Deutsch Taushiro.
+CHANGE_SETTINGS	Ich möchte die Login-Einblendung auf fünf Sekunden setzen.
+CHANGE_SETTINGS	Schalte das Einrasten der Fenster ab, es stört mich.
+SMALL_TALK	Hi Yoshu!
+SMALL_TALK	Na, was geht bei dir?
+SMALL_TALK	Guten Morgen, mein kleiner Dino.
+SMALL_TALK	Mir geht es gut, danke der Nachfrage.
+SMALL_TALK	Wie geht es dir heute so?
+SMALL_TALK	Ich bin heute irgendwie müde.
+SMALL_TALK	Hast du Lust ein bisschen zu quatschen?
+SMALL_TALK	Was hast du heute noch vor?
+SMALL_TALK	Mir ist gerade total langweilig.
+SMALL_TALK	Danke Yoshu, du bist lieb.
+SMALL_TALK	Ich wollte dir nur einen schönen Abend wünschen.
+SMALL_TALK	Wie war dein Tag bisher?
+SMALL_TALK	Hey Kleiner, alles klar?
+SMALL_TALK	Heute ist ein richtig guter Tag.
+SMALL_TALK	Ich bin nicht so toll drauf.
+SMALL_TALK	Das macht Spaß, oder?
+SMALL_TALK	Kannst du mir etwas Nettes erzählen?
+SMALL_TALK	Gute Nacht, schlaf schön!
+SMALL_TALK	Freut mich, dich wiederzusehen.
+SMALL_TALK	Du bist echt cool.
+SMALL_TALK	Ich glaube, ich programmiere heute ein bisschen.
+SMALL_TALK	Naja, mal gucken was der Tag bringt.
+SMALL_TALK	Ich will einfach nur reden, nicht arbeiten.
+SMALL_TALK	Wie fühlt man sich eigentlich als Desktop-Dino?
+SMALL_TALK	Joa, mir geht's ganz okay.
+SMALL_TALK	Was machen wir später zum Spaß?
+SMALL_TALK	Ich mache heute erstmal gar nichts.
+SMALL_TALK	Yoshu, bist du noch wach?
+SMALL_TALK	Du bist ja süß, haha.
+SMALL_TALK	Hallo, ich bin wieder da!
+SMALL_TALK	Du musst gar nichts machen, ich möchte nur quatschen.
+SMALL_TALK	Na Yoshu, hast du gut geschlafen?
+SMALL_TALK	Was treibst du denn da so?
+SMALL_TALK	Danke, das hat mich gerade gefreut.
+SMALL_TALK	Ich bin ziemlich aufgeregt wegen morgen.
+SMALL_TALK	Willst du mit mir über Spiele reden?
+SMALL_TALK	Heute geht es mir super.
+SMALL_TALK	Oh Mann, ich hatte einen langen Tag.
+SMALL_TALK	Huhu, ich bin's.
+
+DELETE_DIR	Lösche den alten Ordner auf meinem Desktop.
+DELETE_DIR	Entferne das komplette Verzeichnis /USER/TESTS.
+DELETE_DIR	Der Ordner Downloads kann weg, lösch ihn.
+DELETE_DIR	Kannst du den Projektordner vollständig löschen?
+DELETE_DIR	Schmeiß den leeren Ordner weg.
+DELETE_DIR	Lösch bitte /USER/DESKTOP/ALT samt Unterordnern.
+DELETE_DIR	Ich möchte dieses Verzeichnis nicht mehr behalten.
+DELETE_DIR	Den Ordner Müll kannst du entfernen.
+DELETE_DIR	Delete folder /USER/TEMP please.
+DELETE_DIR	Yoshu, mach den kompletten Ordner mit den Backups weg.
+DELETE_DIR	Das Verzeichnis /USER/OLD soll gelöscht werden.
+DELETE_DIR	Kann der Ordner auf dem Schreibtisch verschwinden?
+DELETE_DIR	Bitte den Testordner mitsamt Dateien entfernen.
+DELETE_DIR	Entsorge den ganzen Ordner, aber frag erst nach.
+DELETE_DIR	Ordner löschen, nicht nur die Dateien darin.
+
+RENAME_DIR	Benenne den Ordner Projekte in Archiv um.
+RENAME_DIR	Kannst du mein Verzeichnis Fotos zu Bilder umbenennen?
+RENAME_DIR	Der Ordner /USER/ALT soll künftig NEU heißen.
+RENAME_DIR	Ändere den Namen vom Ordner Spiele.
+RENAME_DIR	Ich will meinem Projektordner einen anderen Namen geben.
+RENAME_DIR	Tauf den Ordner Downloads in Eingänge um.
+RENAME_DIR	Bitte das Verzeichnis /USER/STUFF umbenennen.
+RENAME_DIR	Rename directory TEST to BACKUP.
+RENAME_DIR	Aus dem Ordner Uralt mach bitte Archiv2026.
+RENAME_DIR	Yoshu, gib meinem Desktopordner einen neuen Namen.
+RENAME_DIR	Benenne den Ordner mit dem langen Namen in Kurz um.
+RENAME_DIR	Nicht die Datei, den Ordner umbenennen.
+RENAME_DIR	Ändere nur die Bezeichnung des Verzeichnisses.
+RENAME_DIR	Aus /USER/DESKTOP/ORDNER soll /USER/DESKTOP/SAMMLUNG werden.
+RENAME_DIR	Schreib am Ordnernamen ein anderes Wort hin.
+
+COPY_DIR	Kopier mir den ganzen Ordner nach /USER/BACKUP.
+COPY_DIR	Erstelle eine Kopie des Projektverzeichnisses.
+COPY_DIR	Diesen Ordner möchte ich auch im Archiv haben.
+COPY_DIR	Dupliziere den Ordner Bilder samt Unterordnern.
+COPY_DIR	Sichere bitte das ganze Verzeichnis auf dem Desktop.
+COPY_DIR	Ordner /USER/FOTOS nach /USER/COPY kopieren.
+COPY_DIR	Ich brauche eine zweite Version von diesem Ordner.
+COPY_DIR	Kopiere das Verzeichnis mit seinem Inhalt.
+COPY_DIR	Mach mir ein Duplikat des Ordners, nicht nur einer Datei.
+COPY_DIR	Kannst du das ganze Verzeichnis rüberkopieren?
+COPY_DIR	Copy folder /USER/A to /USER/B.
+COPY_DIR	Alle Sachen aus dem Ordner als Ordnerkopie übernehmen.
+
+MOVE_DIR	Verschiebe den ganzen Ordner in /USER/ARCHIV.
+MOVE_DIR	Der Projektordner soll vom Desktop nach /USER/DOCUMENTS.
+MOVE_DIR	Zieh bitte das Verzeichnis Backup woandershin.
+MOVE_DIR	Schieb den Ordner mit allen Unterordnern nach drüben.
+MOVE_DIR	Räume den Ordner /USER/ALT nach /USER/ABLAGE.
+MOVE_DIR	Bitte den kompletten Ordner verlagern.
+MOVE_DIR	Move directory /USER/FILES to /USER/SAFE.
+MOVE_DIR	Das Verzeichnis soll in den Dokumenteordner umziehen.
+MOVE_DIR	Den Bilderordner in einen anderen Pfad verschieben.
+MOVE_DIR	Versetze den Ordner, nicht die einzelne Datei.
+MOVE_DIR	Kannst du diesen Ordner vom Desktop wegräumen?
+MOVE_DIR	Der gesamte Ordner muss an einen anderen Ort.

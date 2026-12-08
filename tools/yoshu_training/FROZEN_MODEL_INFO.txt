@@ -1,0 +1,7 @@
+Yoshu Windows Naive Bayes, 23 labels, quantized 1/512 log scores
+Hand-labelled samples: 478
+Distinct hashed features: 4842
+Held-out exact-label top1: 80/118
+High-margin test subset: 76/104
+Model bytes: 261576
+Blob sha256: b30f4de8be1727fdf73c24018560703e4f2165a75acd4c012de6be5a74dd09a8

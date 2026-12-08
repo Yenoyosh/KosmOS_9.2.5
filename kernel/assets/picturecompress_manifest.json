@@ -1,0 +1,20 @@
+{
+  "logo32": {
+    "raw_bytes": 8192,
+    "independent_bytes": 5155,
+    "shared_bytes": 5285,
+    "package_bytes": 5155,
+    "mode": 3,
+    "dark_sha256": "d8945219ebb3e4867238864a87b78ebfb52acd0324bf477b940884d6cccd0fad",
+    "light_sha256": "f08009e50c6ea2ae840dcbbb309b284b454b4a5eab28bf76574b7eb7afb37289"
+  },
+  "intro192": {
+    "raw_bytes": 294912,
+    "independent_bytes": 118748,
+    "shared_bytes": 118639,
+    "package_bytes": 118639,
+    "mode": 2,
+    "dark_sha256": "e413047f2918c40410d1ed02240ff23b7e3a75c8da2f1c828b48336e4d26fe9f",
+    "light_sha256": "2b686a93a6114ed82be76cc77b503e3530fb58c415956adbc8d2a5885545aca5"
+  }
+}

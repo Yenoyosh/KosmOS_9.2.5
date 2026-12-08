@@ -1,0 +1,123 @@
+# Independent, hand-authored holdout cases. Do not train on these.
+OPEN_APP	Bitte das blaue Terminal-Icon als Programm öffnen.
+OPEN_APP	Ich muss schnell in die Settings rein.
+OPEN_APP	Kann Yoshu mir EDT hochholen?
+OPEN_APP	Öfnne mal den Datei-Manager.
+OPEN_APP	Ich hätte gerne einen Blick auf den Explorer, starte ihn.
+CLOSE_APP	Der Datei-Explorer ist fertig, du kannst ihn wieder zumachen.
+CLOSE_APP	Ich möchte nur die Anwendung wegklicken, nicht das Gerät ausschalten.
+CLOSE_APP	Mach das gerade benutzte Fenster dicht.
+CLOSE_APP	EDT muss jetzt nicht mehr offen bleiben.
+CLOSE_APP	Den Dialog bitte ausblenden und schließen.
+CREATE_FILE	Erstelll mir ein File namens hallo.txt aufm descktop mit Text grüße.
+CREATE_FILE	Wie heißt du? Schreib deinen Namen in eine neue Datei.
+CREATE_FILE	Ich brauche im Ordner /USER eine Datei namens tagebuch.txt.
+CREATE_FILE	Leg bitte eine frische, noch leere Notiz an.
+CREATE_FILE	Die Datei soll neu sein und nur den Inhalt dndd haben.
+MOVE_FILE	Die Datei mit dem kuriosen Namen soll aus dem Desktop-Ordner raus.
+MOVE_FILE	Kannst du bitte das hier nach /USER/ORDNER umziehen lassen?
+MOVE_FILE	Verfrachte meinen Text in ein anderes Verzeichnis.
+MOVE_FILE	Die ausgewählte Datei woanders ablegen, nicht doppelt speichern.
+MOVE_FILE	Pack die Datei zu meinen Dokumenten, aber frag nach welcher.
+COPY_FILE	Kannst du eine Sicherheitskopie meines Notizbuchs erzeugen?
+COPY_FILE	Original bleibt am Platz, ein Duplikat soll nach /USER/BACKUP.
+COPY_FILE	Duplizier diese eine ausgewählte TXT-Datei.
+COPY_FILE	Ich brauche das gleiche Dokument an zwei Orten.
+COPY_FILE	Bitte einen zweiten identischen Stand dieser Datei ablegen.
+DELETE_FILE	Die temporäre Datei kann bitte endgültig entsorgt werden.
+DELETE_FILE	Schmeiß ausschließlich die markierte Datei raus.
+DELETE_FILE	Ich möchte das nicht mehr auf der Platte haben.
+DELETE_FILE	Löschd bitte das alte Log, aber erst nach Bestätigung.
+DELETE_FILE	Kannst du die Datei entfernen, die ich ausgewählt habe?
+LIST_FILES	Ich hätte gern ein Inventar aller Dateien inklusive ihres Textes.
+LIST_FILES	Welche Pfade existieren unter /USER, und was liegt dort?
+LIST_FILES	Enumeriere sämtliche Dateien rekursiv.
+LIST_FILES	Alles auflisten, nach Ordner gruppiert.
+LIST_FILES	Kann ich eine Übersicht von jedem File und dem Pfad bekommen?
+READ_FILE	Lass mich den gespeicherten Inhalt dieser einen Notiz lesen.
+READ_FILE	Was hat jemand in /USER/README.txt geschrieben?
+READ_FILE	Gib mir bitte nur den Dateitext aus.
+READ_FILE	Den Inhalt von dem ausgewählten Dokument anschauen.
+READ_FILE	Lies die Daten dieser Datei, ohne sie zu verändern.
+WRITE_FILE	Bitte ergänz die Notiz um die Wörter Test bestanden.
+WRITE_FILE	Ich habe den Text bearbeitet, jetzt speichern.
+WRITE_FILE	Überschreib die bestehende test.txt mit Hallo Yoshu.
+WRITE_FILE	Ändere den Inhalt, nicht den Dateinamen.
+WRITE_FILE	Schreib diesen Satz ans Ende der geöffneten Datei.
+RENAME_FILE	Die Datei soll jetzt statt alt.txt neu.txt genannt werden.
+RENAME_FILE	Kannst du den Bezeichner der Datei ändern?
+RENAME_FILE	Verpasse meinem Bericht bitte einen neuen Namen.
+RENAME_FILE	Benenne das komische File in normal.txt um.
+RENAME_FILE	Nur den Namen anpassen; bitte den Ordner nicht wechseln.
+CREATE_DIR	Eine neue Ablage mit Namen Schule anlegen, bitte.
+CREATE_DIR	Richte unter /USER einen Projektordner ein.
+CREATE_DIR	Kannst du einen leeren Unterordner namens Bilder machen?
+CREATE_DIR	Ordner hinzufügen, Datei brauch ich keine.
+CREATE_DIR	Leg eine neue Directory auf dem Desktop an.
+RESTART_SYSTEM	Bitte rebooot den Rechner komplett.
+RESTART_SYSTEM	Ich will nach dem Neustart wieder hier weitermachen.
+RESTART_SYSTEM	Lass KosmOS einmal neu hochkommen.
+RESTART_SYSTEM	Rerstart, aber erst wenn ich das bestätige.
+RESTART_SYSTEM	Nicht herunterfahren, nur neu booten.
+SHUTDOWN_SYSTEM	Mach den Computer bitte komplett aus.
+SHUTDOWN_SYSTEM	Ich bin fertig, KosmOS darf sich abschalten.
+SHUTDOWN_SYSTEM	Fahr die ganze Maschine runter, bitte vorher fragen.
+SHUTDOWN_SYSTEM	Power-off für den PC auslösen.
+SHUTDOWN_SYSTEM	Bitte abschalten und ausgeschaltet lassen.
+SYS_INFO	Welche CPU-Temperatur ist gerade gemessen?
+SYS_INFO	Was ist die aktuelle RAM-Auslastung?
+SYS_INFO	Ich hätte gern eine Übersicht über Kernel und Hardware.
+SYS_INFO	Sag mir bitte die installierte Version des Systems.
+SYS_INFO	Wie lang läuft dieser Boot schon?
+HELP	Kannst du mir ein paar Befehlsbeispiele zeigen?
+HELP	Wie spreche ich mit dir, Yoshu?
+HELP	Gibt es eine Hilfe für die Assistentenfunktionen?
+HELP	Ich will lernen, welche Aufgaben du übernehmen kannst.
+HELP	Zeig mir die Befehlsreferenz.
+CANCEL	Nein warte, ich ziehe alles zurück.
+CANCEL	Bitte diesen geplanten Vorgang stoppen.
+CANCEL	Verwerfe das eben Vorgeschlagene sofort.
+CANCEL	Doch lieber nichts verändern.
+CANCEL	Lass die ausstehende Aufgabe fallen.
+UNKNOWN	Ich wollte nur nachfragen, wie man eine Datei erstellt.
+UNKNOWN	Warum ist dein Bürostuhl blau?
+UNKNOWN	Vielleicht sollte ich den PC später mal neu starten.
+UNKNOWN	Die Datei soll nicht gelöscht werden.
+UNKNOWN	Wie lange kann ein Dinosaurier schlafen?
+UNKNOWN	Ich denke gerade über einen neuen Ordner nach.
+UNKNOWN	Ich mag deinen Desktop sehr.
+UNKNOWN	Hast du Hunger, Yoshu?
+UNKNOWN	Was könnte ich heute programmieren?
+UNKNOWN	Ich will keine Datei erstellen, das war nur ein Beispiel.
+CHANGE_SETTINGS	Kannst du das Wallpaper auf die Berge umstellen?
+CHANGE_SETTINGS	Ich hätte gern Englisch als Systemsprache.
+CHANGE_SETTINGS	Deaktivier bitte dieses Fenster-Snapping.
+CHANGE_SETTINGS	Die Taskleiste soll kleiner sein.
+CHANGE_SETTINGS	Mach die Systemtöne weg, die nerven.
+CHANGE_SETTINGS	Die Anmeldung darf vier Sekunden dauern.
+CHANGE_SETTINGS	Schalte erweiterten Zugriff ein.
+CHANGE_SETTINGS	Lass die Icons auf dem Desktop sichtbar.
+SMALL_TALK	Huhu Yoshu, wie fühlst du dich?
+SMALL_TALK	Wünsche dir einen schönen Tag!
+SMALL_TALK	Bei mir läuft's eigentlich ganz gut.
+SMALL_TALK	Was willst du heute Schönes unternehmen?
+SMALL_TALK	Ich bin gerade etwas traurig.
+SMALL_TALK	Na, kleiner Freund, bist du da?
+SMALL_TALK	Ich geh jetzt schlafen, bis morgen!
+SMALL_TALK	Deine Hilfe war klasse, danke.
+
+DELETE_DIR	Bitte wirf den ganzen Ordner /USER/GEISTER weg.
+DELETE_DIR	Schaff das alte Verzeichnis samt Inhalt fort.
+DELETE_DIR	Kann der Ordner KRAM gelöscht werden?
+
+RENAME_DIR	Änder bitte den Ordnernamen von Werke auf Arbeiten.
+RENAME_DIR	Nenne /USER/DESKTOP/LANG ab sofort KURZ.
+RENAME_DIR	Ich möchte den Verzeichnisnamen korrigieren.
+
+COPY_DIR	Verdopple bitte den gesamten Ordner /USER/NOTIZEN.
+COPY_DIR	Eine Kopie des kompletten Verzeichnisses nach /USER/SICHER wäre gut.
+COPY_DIR	Den ganzen Ordner und seine Unterordner duplizieren.
+
+MOVE_DIR	Bring den Ordner Projekt von /USER/DESKTOP nach /USER/ARCHIV.
+MOVE_DIR	Räume das komplette Verzeichnis an einen neuen Speicherplatz.
+MOVE_DIR	Schieb meinen Testordner in /USER/DOCUMENTS.

@@ -1,0 +1,6 @@
+[alias]
+xtask = "run -p xtask --"
+build-image = "run -p xtask -- build-image"
+run-qemu = "run -p xtask -- run-qemu"
+build-uefi-iso = "run -p xtask -- build-uefi-iso"
+run-qemu-uefi = "run -p xtask -- run-qemu-uefi"

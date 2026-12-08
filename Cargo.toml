@@ -1,0 +1,30 @@
+[workspace]
+resolver = "3"
+members = ["kernel", "xtask", "uefi_custom_boot"]
+exclude = ["vendor/embedded-tls"]
+
+[profile.dev]
+panic = "abort"
+debug = 0
+opt-level = 1
+lto = "thin"
+
+[profile.release]
+panic = "abort"
+opt-level = "z"
+lto = "thin"
+codegen-units = 1
+debug = 0
+debug-assertions = false
+overflow-checks = false
+strip = "symbols"
+
+[profile.dev.package.kernel]
+opt-level = "z"
+codegen-units = 1
+debug-assertions = false
+overflow-checks = false
+strip = "symbols"
+
+[patch.crates-io]
+embedded-tls = { path = "vendor/embedded-tls" }

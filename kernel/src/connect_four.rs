@@ -1,0 +1,35 @@
+//! Native, bounded Connect Four search. 7-bit column stride, bitboard win tests.
+use crate::{fluent as f,sync::Locked};
+use f::Rect;
+const ORDER:[usize;7]=[3,2,4,1,5,0,6];
+const BOTTOM:u64=0x40810204081;
+const MASK:u64=BOTTOM*63;
+#[derive(Clone,Copy,Debug)]struct Board{p:[u64;2],turn:usize}
+impl Board{const EMPTY:Self=Self{p:[0;2],turn:0};fn occupied(self)->u64{self.p[0]|self.p[1]}fn bit(self,c:usize)->u64{let base=1u64<<(7*c);(self.occupied().wrapping_add(base))&(63*base)}fn play(self,c:usize)->Option<Self>{if c>=7{return None;}let bit=self.bit(c);if bit==0{return None;}let mut b=self;b.p[b.turn]|=bit;b.turn^=1;Some(b)}fn winner(self)->Option<usize>{if wins(self.p[0]){Some(0)}else if wins(self.p[1]){Some(1)}else{None}}fn full(self)->bool{self.occupied()==MASK}}
+fn wins(p:u64)->bool{for s in [1,7,6,8]{let a=p&(p>>s);if a&(a>>(2*s))!=0{return true;}}false}
+fn winning_moves(b:Board,p:usize)->u8{let mut result=0;for c in 0..7{let bit=b.bit(c);if bit!=0&&wins(b.p[p]|bit){result|=1<<c;}}result}
+fn safe(b:Board,c:usize)->bool{b.play(c).is_some_and(|n|n.winner().is_some()||winning_moves(n,n.turn)==0)}
+fn heuristic(b:Board,p:usize)->i32{let own=b.p[p];let opp=b.p[p^1];let mut s=((own&(63<<21)).count_ones() as i32-(opp&(63<<21)).count_ones() as i32)*12;for col in 0..7{for row in 0..6{for(dc,dr)in [(1i32,0i32),(0,1),(1,1),(1,-1)]{let ec=col as i32+3*dc;let er=row as i32+3*dr;if !(0..7).contains(&ec)||!(0..6).contains(&er){continue;}let mut mask=0;for k in 0..4{mask|=1u64<<((col as i32+k*dc)*7+row as i32+k*dr);}let a=(own&mask).count_ones();let o=(opp&mask).count_ones();if o==0{s+=[0,1,7,40,0][a as usize];}if a==0{s-=[0,1,7,45,0][o as usize];}}}}s}
+// Cache exact values only (no cut-off bound stored as an exact score).
+#[derive(Clone,Copy)]struct Entry{a:u64,b:u64,turn:usize,depth:u8,score:i32,valid:bool}
+const EMPTY:Entry=Entry{a:0,b:0,turn:0,depth:0,score:0,valid:false};
+const CACHE:usize=512;
+fn key(b:Board,d:u8)->usize{(b.p[0].wrapping_mul(0x9e3779b97f4a7c15)^b.p[1].rotate_left(17)^(b.turn as u64)<<8^d as u64)as usize&(CACHE-1)}
+fn search(b:Board,d:u8,mut alpha:i32,beta:i32,nodes:&mut usize,cache:&mut[Entry])->Option<i32>{if *nodes==0{return None;}*nodes-=1;if b.winner().is_some(){return Some(-10000-d as i32);}if b.full(){return Some(0);}let k=key(b,d);let e=cache[k];if e.valid&&e.a==b.p[0]&&e.b==b.p[1]&&e.turn==b.turn&&e.depth==d{return Some(e.score);}if winning_moves(b,b.turn)!=0{return Some(10000+d as i32);}if d==0{return Some(heuristic(b,b.turn));}let start=alpha;let mut best=-20000;let mut cutoff=false;for c in ORDER{if let Some(n)=b.play(c){let score=-search(n,d-1,-beta,-alpha,nodes,cache)?;best=best.max(score);alpha=alpha.max(score);if alpha>=beta{cutoff=true;break;}}}if !cutoff&&best>start&&best<beta{cache[k]=Entry{a:b.p[0],b:b.p[1],turn:b.turn,depth:d,score:best,valid:true};}Some(best)}
+struct Game{board:Board,mode:usize,level:usize,pending:bool,generation:u64}
+static G:Locked<Game>=Locked::new(Game{board:Board::EMPTY,mode:1,level:3,pending:false,generation:0});
+fn reset(g:&mut Game){g.board=Board::EMPTY;g.pending=g.mode==2;g.generation=g.generation.wrapping_add(1);}
+fn apply(g:&mut Game,c:usize){if g.board.winner().is_some()||g.board.full(){return;}if let Some(b)=g.board.play(c){g.board=b;g.generation=g.generation.wrapping_add(1);g.pending=b.winner().is_none()&&!b.full()&&(g.mode==2||g.mode==1&&b.turn==1);}}
+struct Think{board:Board,generation:u64,depth:u8,target:u8,next:usize,best:i32,round:usize,answer:usize,cache:alloc::vec::Vec<Entry>}
+static THINK:Locked<Option<Think>>=Locked::new(None);
+// One bounded root search per main-loop pass; fall back to last completed depth.
+// A single pass is limited to 2500 search nodes, no unbounded recursion or cache.
+pub fn poll()->bool{let (b,generation,level)={let g=G.lock();if !g.pending{return false;}(g.board,g.generation,g.level)};let mut t=THINK.lock();if t.as_ref().is_none_or(|v|v.generation!=generation){let immediate=winning_moves(b,b.turn);if immediate!=0{let c=ORDER.into_iter().find(|c|immediate&(1<<*c)!=0).unwrap_or(3);let mut g=G.lock();if g.generation==generation{apply(&mut g,c);}return true;}let legal=ORDER.into_iter().find(|&c|safe(b,c)).or_else(||ORDER.into_iter().find(|&c|b.bit(c)!=0));let Some(answer)=legal else{return false;};let fork=ORDER.into_iter().find(|&c|safe(b,c)&&b.play(c).is_some_and(|n|winning_moves(n,b.turn).count_ones()>=2));if let Some(c)=fork{let mut g=G.lock();if g.generation==generation{apply(&mut g,c);}return true;}*t=Some(Think{board:b,generation,depth:1,target:[2,4,6,8][level.min(3)],next:0,best:-20000,round:answer,answer,cache:alloc::vec![EMPTY;CACHE]});}
+ let v=t.as_mut().unwrap();let any_safe=ORDER.into_iter().any(|c|safe(v.board,c));let mut finish=false;while v.next<7{let c=ORDER[v.next];v.next+=1;if any_safe&&!safe(v.board,c){continue;}let Some(n)=v.board.play(c)else{continue;};let mut nodes=2500;match search(n,v.depth.saturating_sub(1),-20000,20000,&mut nodes,&mut v.cache){Some(s)=>{if -s>v.best{v.best=-s;v.round=c;}},None=>{finish=true;}}break;}
+ if v.next>=7&&!finish{v.answer=v.round;if v.depth>=v.target{finish=true;}else{v.depth+=1;v.next=0;v.best=-20000;}}
+ if finish{let c=v.answer;*t=None;let mut g=G.lock();if g.generation==generation{apply(&mut g,c);}return true;}false}
+fn layout(r:Rect)->(Rect,[Rect;3]){let cell=(r.w.saturating_sub(18)/7).min(r.h.saturating_sub(80)/6).max(1);let w=cell*7;let b=Rect::new(r.x+r.w.saturating_sub(w)/2,r.y+65,w,cell*6);let cw=r.w.saturating_sub(24)/3;(b,[Rect::new(r.x+6,r.y+5,cw,28),Rect::new(r.x+10+cw,r.y+5,cw,28),Rect::new(r.x+14+cw*2,r.y+5,cw,28)])}
+pub fn draw(r:Rect){let g=G.lock();let p=f::palette();f::fill(r,p.surface);let(b,buttons)=layout(r);for(i,label)in [["Local PvP","vs Yrengo","AI vs AI"][g.mode],["Easy","Medium","Hard","Very Hard"][g.level],"New game"].iter().enumerate(){f::button(buttons[i],label,i==0);}let status=match g.board.winner(){Some(0)=>"Blue wins!",Some(1)=>"Green wins!",_ if g.board.full()=>"Draw",_ if g.pending=>"Yrengo is thinking...",_ if g.board.turn==0=>"Blue to move",_=>"Green to move"};f::centered(Rect::new(r.x,r.y+37,r.w,22),status,p.text);f::rounded(b,6,[34,63,105],None);let c=b.w/7;for col in 0..7{for row in 0..6{let bit=1u64<<(col*7+5-row);let color=if g.board.p[0]&bit!=0{[60,160,255]}else if g.board.p[1]&bit!=0{[77,215,100]}else{[17,31,50]};let d=c.saturating_sub(6);f::rounded(Rect::new(b.x+col*c+3,b.y+row*c+3,d,d),d/2,color,None);}}}
+pub fn click(r:Rect,x:usize,y:usize){let(b,buttons)=layout(r);let mut g=G.lock();if buttons[0].contains(x,y){g.mode=(g.mode+1)%3;reset(&mut g);return;}if buttons[1].contains(x,y){g.level=(g.level+1)%4;reset(&mut g);return;}if buttons[2].contains(x,y){reset(&mut g);return;}if !g.pending&&g.mode!=2&&b.contains(x,y){let c=(x-b.x)/(b.w/7).max(1);apply(&mut g,c);}}
+pub fn stop(){let mut g=G.lock();g.pending=false;g.generation=g.generation.wrapping_add(1);drop(g);*THINK.lock()=None;}
+#[cfg(test)]mod tests{use super::*;#[test]fn win(){let mut b=Board::EMPTY;for c in [0,1,0,1,0,1,0]{b=b.play(c).unwrap();}assert_eq!(b.winner(),Some(0));}#[test]fn mask(){assert_eq!(MASK.count_ones(),42);}}

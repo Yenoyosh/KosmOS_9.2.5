@@ -1,0 +1,8 @@
+/target/
+/UPLOAD/
+/.build/
+*.img
+*.iso
+*.log
+__pycache__/
+.env

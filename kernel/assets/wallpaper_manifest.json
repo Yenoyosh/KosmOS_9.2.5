@@ -1,0 +1,50 @@
+{
+  "dark": {
+    "width": 960,
+    "height": 600,
+    "raw_bytes": 1152000,
+    "compressed_bytes": 73397,
+    "mode": 1,
+    "preview_bytes": 11520,
+    "sha256": "c1c7d926f6186f5ab4086bbc4c551509b0198378ca10f2fbd1f83de9855c2fb8"
+  },
+  "light": {
+    "width": 960,
+    "height": 600,
+    "raw_bytes": 1152000,
+    "compressed_bytes": 45743,
+    "mode": 1,
+    "preview_bytes": 11520,
+    "sha256": "83941db55fc6bb93cef90251ed0507afd3abb8034592a4370a31449b647d01ec"
+  },
+  "gull": {
+    "width": 960,
+    "height": 540,
+    "original": "1468.jpg",
+    "raw_bytes": 1036800,
+    "compressed_bytes": 346328,
+    "mode": 1,
+    "preview_bytes": 11520,
+    "sha256": "734184f0c45d6ec78ad67ab59c7560e87e8ab4f69d92d9555c599c4ca8ae5c10"
+  },
+  "saturn": {
+    "width": 960,
+    "height": 540,
+    "original": "Figura_2.jpg",
+    "raw_bytes": 1036800,
+    "compressed_bytes": 211392,
+    "mode": 1,
+    "preview_bytes": 11520,
+    "sha256": "b81d8cc190e63e630db268dcfdb4874746f5d70dc362b243437241d36308fef8"
+  },
+  "mystic": {
+    "width": 800,
+    "height": 450,
+    "original": "image(20261205-154924).png",
+    "raw_bytes": 720000,
+    "compressed_bytes": 330369,
+    "mode": 2,
+    "preview_bytes": 11520,
+    "sha256": "b435f98bc05b998024e97c4f3c1b91c6980c915112c2309e68a3ed452513cc5b"
+  }
+}

@@ -1,0 +1,15 @@
+[package]
+name = "kosmos-tls-regression"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+
+[dependencies]
+embedded-tls = { path = "../../../vendor/embedded-tls", default-features = false, features = ["rustpki", "p384", "ed25519", "rsa"] }
+sha2 = { version = "0.10.9", default-features = false }
+p256 = { version = "0.13.2", default-features = false, features = ["ecdsa"] }
+rand_chacha = "0.3.1"
+rand_core = "0.6.4"
+embedded-io = "0.7.1"
+

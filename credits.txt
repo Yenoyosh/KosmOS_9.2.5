@@ -1,0 +1,28 @@
+Schriftart: Noto Sans Regular
+Copyright (c) 2010, 2012–2020 Google Inc.
+Copyright (c) 2015–2020 Google LLC.
+Lizenz: SIL Open Font License 1.1 (OFL-1.1)
+Quelle: https://fonts.google.com/noto
+
+Desktop-Hintergrundbild: Juvenile Western gull
+Juvenile Western gull, Karney, Lee/USFWS, Public Domain, https://www.fws.gov/media/juvenile-western-gull
+
+Das nordpolare Hexagon des Saturn
+
+(c) Planetary Sciences Group, UPV/EHU und Cassini NASA/ESA (2013): Das nordpolare Hexagon des Saturn. Aufnahme vom 26.02.2013. Veröffentlicht bei Spektrum der Wissenschaft am 08.04.2014. https://www.spektrum.de/news/ringplanet-saturn/1281541
+
+KosmOS Universe – Mystic Mountain (2010): (c) NASA, ESA, M. Livio and the Hubble 20th Anniversary Team (STScI); CC BY 4.0.
+https://esahubble.org/images/heic1007a/
+
+KosmOS Universe – Rho Ophiuchi (2023): (c) NASA, ESA, CSA, STScI, K. Pontoppidan (STScI), A. Pagan (STScI); CC BY 4.0.
+https://esawebb.org/images/weic2316a/
+
+KosmOS Universe – Horsehead Nebula (2023): (c) ESA/Euclid/Euclid Consortium/NASA, J.-C. Cuillandre (CEA Paris-Saclay), G. Anselmi (Bildbearbeitung); CC BY-SA 3.0 IGO.
+https://www.esa.int/ESA_Multimedia/Images/2023/11/Euclid_s_view_of_the_Horsehead_Nebula
+
+Die KosmOS-Hintergrundbilder wurden für die Verwendung in KosmOS zugeschnitten, in ein anderes Dateiformat konvertiert und komprimiert.
+
+
+Externe Rust-Bibliotheken
+
+KosmOS verwendet zahlreiche externe Open-Source-Bibliotheken (Crates) mit insgesamt über 120 direkten und indirekten Abhängigkeiten. Diese unterliegen ihren jeweiligen Open-Source-Lizenzen.
